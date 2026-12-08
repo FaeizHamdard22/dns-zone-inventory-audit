@@ -1,0 +1,4 @@
+name,type,value
+web.example,A,192.0.2.1
+web6.example,AAAA,2001:db8::1
+alias.example,CNAME,web.example
